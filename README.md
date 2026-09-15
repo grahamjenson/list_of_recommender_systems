@@ -63,6 +63,7 @@ The open-source recommender systems are:
 1. [RecBole](https://github.com/RUCAIBox/RecBole) is a python library for recommender systems with more than 100 recommendation algorithms implemented.
 1. [LibRecommender](https://github.com/massquantity/LibRecommender) is an end-to-end recommender system. It contains a training and a serving module to let users quickly train and deploy different kinds of recommendation models.
 1. [Disco](https://github.com/ankane/disco) is a high-performance, open-source collaborative filtering library for Ruby and Rails applications. It supports both explicit and implicit feedback, and uses matrix factorization algorithms.
+1. [Cicerone](https://cicerone.dev) is a Python batch recommender built on rectools and LightFM. It trains hybrid models from interaction events, writes per-user top-K lists, and can serve them from a read-only HTTP API with a Basic-Auth dashboard. Source on [github](https://github.com/torbido-hq/cicerone).
 
 ## Non-SaaS Product Recommender Systems
 
