@@ -111,6 +111,7 @@ In addition to generic recommender systems, I decided to add a list of applicati
 1. [MAL](https://myanimelist.net/) based [only similar users](http://affinity.animesos.net/)[rec](https://graph.anime.plus/) and [rec](http://www.animerecs.com/)  *suggested by [ran88dom99](https://github.com/ran88dom99)*
 1. [NewsPortalUserInteractions](https://www.kaggle.com/gspmoreira/news-portal-user-interactions-by-globocom) A large dataset provided by [globo.com](https://www.globo.com) for news recommendation *suggested by [guedes-joaofelipe](https://github.com/guedes-joaofelipe)*
 1. [ContentWise](https://www.contentwise.tv/) UX management solution for digital media entertainment. *suggested by [GiovanniPaoloGibilisco](https://github.com/GiovanniPaoloGibilisco)*
+1. [zig~zag](https://www.zig-zag.fm/) Music discovery web app: a map of over 3 million releases from the Discogs catalogue, laid out by similarity and coloured by style, to navigate and play from, plus weekly personalised playlists
 
 ## Books
 
